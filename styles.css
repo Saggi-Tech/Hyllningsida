@@ -1,0 +1,46 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+body{
+    background-color: blue;
+}
+
+header{
+    display: block;
+    align-items: center;
+    text-align: center;
+}
+
+.Hyllning{
+    display: block;
+    align-items: center;
+    text-align: center;
+    border: 3px solid #000000;
+    background-color: red;
+}
+
+.Beskriv{
+    display: block;
+    align-items: center;
+    text-align: center;
+    border: 3px solid #000000;
+    background-color: red;
+}
+
+.Listan{
+    display: block;
+    align-items: center;
+    text-align: center;
+    border: 3px solid #000000;
+    background-color: red;
+}
+
+.Listan li{
+    display: block;
+    align-items: center;
+    text-align: center;
+}
+
+footer{
+    border: 3px solid #000000;
+    background-color: red;
+}
